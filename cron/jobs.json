@@ -159,15 +159,15 @@
       "schedule_display": "every day at 7:55am",
       "repeat": {
         "times": null,
-        "completed": 36
+        "completed": 37
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-24T09:20:55.457205+03:00",
-      "next_run_at": "2026-11-28T07:55:00+03:00",
-      "last_run_at": "2026-11-27T08:33:43.396934+03:00",
+      "next_run_at": "2026-11-29T07:55:00+03:00",
+      "last_run_at": "2026-11-28T08:09:59.308727+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -191,13 +191,13 @@
       "attach_to_session": false,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T07:55:00+03:00",
-        "dispatched_at": "2026-11-27T07:55:58.710330+03:00",
-        "lateness_seconds": 58.7,
+        "scheduled_at": "2026-11-28T07:55:00+03:00",
+        "dispatched_at": "2026-11-28T07:55:22.941571+03:00",
+        "lateness_seconds": 22.9,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "d48962fd0fc44b8da25d95deac47b66a"
+        "eec378ad016e494ab19b62a9845cd89a"
       ],
       "last_delivery_reached_none": null
     },
@@ -224,15 +224,15 @@
       "schedule_display": "every day at 10am",
       "repeat": {
         "times": null,
-        "completed": 20
+        "completed": 21
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-06T17:42:01.234994+03:00",
-      "next_run_at": "2026-11-28T10:00:00+03:00",
-      "last_run_at": "2026-11-27T10:01:14.469017+03:00",
+      "next_run_at": "2026-11-29T10:00:00+03:00",
+      "last_run_at": "2026-11-28T10:01:03.035038+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -255,14 +255,14 @@
       "workdir": null,
       "timezone": "Europe/Moscow",
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T10:00:00+03:00",
-        "dispatched_at": "2026-11-27T10:00:58.770333+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-11-28T10:00:00+03:00",
+        "dispatched_at": "2026-11-28T10:00:23.150181+03:00",
+        "lateness_seconds": 23.2,
         "kind": "on_time"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "aae21e81549846d9994461ad120e6fdf"
+        "ba909745ef114fb89dc3b28a4e7f037c"
       ]
     },
     {
@@ -345,24 +345,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:14.247879+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:29:39.380082+03:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:43:21.085317+03:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 34,720 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-26T23:00:12.203395+03:00",
-        "detail": "RuntimeError: Failed to read cron database: [Errno 13] Permission denied: 'C:\\\\Users\\\\Пользователь\\\\AppData\\\\Local\\\\hermes\\\\cron\\\\jobs.json'"
+        "at": "2026-11-28T23:43:21.085317+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 34,720 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -377,12 +377,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "3f261a0e8fb9405fb0de16f7c1b2b823"
+        "01828bfcdcf14895881f47383faf50ff"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -409,24 +409,24 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:17.917947+03:00",
-      "next_run_at": "2026-11-28T09:00:00+03:00",
-      "last_run_at": "2026-11-25T18:49:15.127885+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 20,608 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-12-05T09:00:00+03:00",
+      "last_run_at": "2026-11-28T09:21:33.135424+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-11-25T18:49:15.127885+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 20,608 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -441,8 +441,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "ae30972203164693bd2c473e45736b4e"
-      ]
+        "bd0ddfd38e8a4b3c9841708f3e9de597"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-11-28T09:00:00+03:00",
+        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
+        "lateness_seconds": 23.1,
+        "kind": "on_time"
+      }
     },
     {
       "id": "ac99e6e05238",
@@ -467,24 +473,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.749608+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:14:49.429717+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,936 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:27:28.265381+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-11-27T23:14:49.429717+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,936 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 4,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -499,12 +505,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "7b56551935da4aecac120059227ff8fe"
+        "ec2c064f4ecc472daf49afb7f2232b1b"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -589,15 +595,15 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.920701+03:00",
-      "next_run_at": "2026-11-28T22:00:00+03:00",
-      "last_run_at": "2026-11-27T22:03:42.297687+03:00",
+      "next_run_at": "2026-11-29T22:00:00+03:00",
+      "last_run_at": "2026-11-28T22:04:26.476008+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -618,12 +624,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "4b3a60a797b2486e94cec4e2bc5ab98c"
+        "7760acdd3ec34430a471af30be007819"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T22:00:00+03:00",
-        "dispatched_at": "2026-11-27T22:00:03.491308+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T22:00:00+03:00",
+        "dispatched_at": "2026-11-28T22:00:23.440538+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -650,15 +656,15 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 2
+        "completed": 3
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:27.036298+03:00",
-      "next_run_at": "2026-11-28T07:55:00+03:00",
-      "last_run_at": "2026-11-27T08:04:44.602483+03:00",
+      "next_run_at": "2026-11-29T07:55:00+03:00",
+      "last_run_at": "2026-11-28T08:09:49.271179+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -679,12 +685,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "3dc7db1e8f934db7b5639b1f4053a87b"
+        "5cf1a0a235dc4db49d5fcceebdd25080"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T07:55:00+03:00",
-        "dispatched_at": "2026-11-27T07:55:58.710330+03:00",
-        "lateness_seconds": 58.7,
+        "scheduled_at": "2026-11-28T07:55:00+03:00",
+        "dispatched_at": "2026-11-28T07:55:22.941571+03:00",
+        "lateness_seconds": 22.9,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -712,24 +718,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.807049+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:14:49.462929+03:00",
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:43:21.394114+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 24,072 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 32,837 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-27T23:14:49.462929+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 24,072 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-11-28T23:43:21.394114+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 32,837 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 2,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -744,12 +750,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "9dda924b57f341bcaea40f355771c05b"
+        "0f882da67fc7489ba4cabb71dd0f9ad6"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -776,24 +782,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.909121+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:14:49.476698+03:00",
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:43:21.372265+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 35,970 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 41,745 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-27T23:14:49.476698+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 35,970 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-11-28T23:43:21.372265+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 41,745 tokens — well under the 160,000-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 3,
+      "failure_streak": 4,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -808,12 +814,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "c69a1ae633074e4bb0cd88a925305d67"
+        "1be4e80e1c4a4919bca2c4bb838a1bec"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -840,15 +846,15 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:37.001794+03:00",
-      "next_run_at": "2026-11-28T09:00:00+03:00",
-      "last_run_at": "2026-11-25T18:58:10.297087+03:00",
+      "next_run_at": "2026-12-05T09:00:00+03:00",
+      "last_run_at": "2026-11-28T09:14:43.543899+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -869,8 +875,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "c515de0e879c4582963dd9f11cc22a3e"
-      ]
+        "9fcbf21c00ba422d9d279263fd72db0a"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-11-28T09:00:00+03:00",
+        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
+        "lateness_seconds": 23.1,
+        "kind": "on_time"
+      }
     },
     {
       "id": "4ab90e9b3e92",
@@ -950,15 +962,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.245142+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:29:39.404407+03:00",
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:50:40.473459+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -982,12 +994,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "1cd08dc6de0444159421a9d6730f3658"
+        "debf1ac8a7344676b56a01086e076c74"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -1014,24 +1026,24 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.363611+03:00",
-      "next_run_at": "2026-11-28T09:00:00+03:00",
-      "last_run_at": "2026-11-25T21:29:13.653849+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,267 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-12-05T09:00:00+03:00",
+      "last_run_at": "2026-11-28T09:24:01.137412+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-11-25T21:29:13.653849+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,267 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1046,8 +1058,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "484d6541f1cb45fd8e5d5d2b78e15c7b"
-      ]
+        "c7adab73cc61492786723ba6b080756e"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-11-28T09:00:00+03:00",
+        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
+        "lateness_seconds": 23.1,
+        "kind": "on_time"
+      }
     },
     {
       "id": "6d7568d69ce3",
@@ -1072,15 +1090,15 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.480352+03:00",
-      "next_run_at": "2026-11-28T22:00:00+03:00",
-      "last_run_at": "2026-11-27T22:03:48.317898+03:00",
+      "next_run_at": "2026-11-29T22:00:00+03:00",
+      "last_run_at": "2026-11-28T22:04:20.527985+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1104,12 +1122,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "55aad9d58f9c473da45b7260100511ff"
+        "dcb52c456f4c4481a72f25edb0b5866d"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T22:00:00+03:00",
-        "dispatched_at": "2026-11-27T22:00:03.491308+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T22:00:00+03:00",
+        "dispatched_at": "2026-11-28T22:00:23.440538+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1137,15 +1155,15 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 2
+        "completed": 3
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.580534+03:00",
-      "next_run_at": "2026-11-28T07:55:00+03:00",
-      "last_run_at": "2026-11-27T08:04:12.514679+03:00",
+      "next_run_at": "2026-11-29T07:55:00+03:00",
+      "last_run_at": "2026-11-28T08:00:49.819058+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1166,12 +1184,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "c11822680dec4ac6af39ea707797b353"
+        "09998e24be994a4c90886a373e0d4e49"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T07:55:00+03:00",
-        "dispatched_at": "2026-11-27T07:55:58.710330+03:00",
-        "lateness_seconds": 58.7,
+        "scheduled_at": "2026-11-28T07:55:00+03:00",
+        "dispatched_at": "2026-11-28T07:55:22.941571+03:00",
+        "lateness_seconds": 22.9,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1199,15 +1217,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 3
+        "completed": 4
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:48.833929+03:00",
-      "next_run_at": "2026-11-28T23:00:00+03:00",
-      "last_run_at": "2026-11-27T23:24:58.573002+03:00",
+      "next_run_at": "2026-11-29T23:00:00+03:00",
+      "last_run_at": "2026-11-28T23:26:27.937766+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1231,12 +1249,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "2401831f3bbf41f2aca5ba7970773b0e"
+        "85bdb717ccd44fd78f8eb531341d4d42"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-27T23:00:00+03:00",
-        "dispatched_at": "2026-11-27T23:00:03.489309+03:00",
-        "lateness_seconds": 3.5,
+        "scheduled_at": "2026-11-28T23:00:00+03:00",
+        "dispatched_at": "2026-11-28T23:00:23.444228+03:00",
+        "lateness_seconds": 23.4,
         "kind": "on_time"
       }
     },
@@ -1263,15 +1281,15 @@
       "schedule_display": "0 9 * * 6",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:48.935636+03:00",
-      "next_run_at": "2026-11-28T09:00:00+03:00",
-      "last_run_at": "2026-11-25T21:31:27.099360+03:00",
+      "next_run_at": "2026-12-05T09:00:00+03:00",
+      "last_run_at": "2026-11-28T09:12:15.581031+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1292,8 +1310,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "b23aaf797dd94793b162aa4ed371e0d8"
-      ]
+        "2cdb498bc570412bb8dda5378dd014d1"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-11-28T09:00:00+03:00",
+        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
+        "lateness_seconds": 23.1,
+        "kind": "on_time"
+      }
     },
     {
       "id": "46ebd9eb2619",
@@ -1412,5 +1436,5 @@
       ]
     }
   ],
-  "updated_at": "2026-11-27T23:29:41.482145+03:00"
+  "updated_at": "2026-11-28T23:50:41.368977+03:00"
 }

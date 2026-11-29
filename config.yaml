@@ -53,6 +53,7 @@ command_allowlist:
   - overwrite project env/config file
   - recursive delete
   - script execution via -e/-c flag
+  - stop/restart hermes gateway (kills running agents)
 compression:
   checkpoint_required: false
   codex_app_server_auto: native
@@ -469,3 +470,5 @@ web:
   search_backend: ddgs
 gateway:
   multiplex_profiles: true
+sessions:
+  auto_prune: true
