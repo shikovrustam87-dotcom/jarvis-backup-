@@ -3,7 +3,7 @@ agent:
   fast_auto_seconds: 60
   max_turns: 90
   personalities: {}
-  reasoning_effort: medium
+  reasoning_effort: ultra
   service_tier: ''
   verbose: false
 approvals:
@@ -98,8 +98,8 @@ display:
   language: ru
   personality: pirate
   pet:
-    enabled: true
-    scale: 0.66
+    enabled: false
+    scale: 0.6
     slug: snow-dragon
   show_reasoning: false
   skin: jarvis
@@ -304,6 +304,10 @@ plugins:
     - open-whispr
     - provider-status
     - voice-studio
+  entries:
+    omh:
+      settings:
+        omh_home: ~/.omh
 prompt_caching:
   cache_ttl: 5m
 providers:
