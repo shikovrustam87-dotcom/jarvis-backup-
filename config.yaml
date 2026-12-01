@@ -424,9 +424,12 @@ tts:
   fish-audio:
     voice: 9cc9f84a0e6c461bab1ab3c045d52240
   piper:
-    voice: ru_RU-denis-medium
+    voice: ru_RU-dmitri-medium
     voices_dir: "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\cache\\piper-voices"
-  provider: yandex
+    length_scale: 1.05
+    noise_scale: 0.75
+    noise_w_scale: 0.9
+  provider: piper
   providers:
     gemini:
       command: "C:\\\\Users\\\\Пользователь\\\\AppData\\\\Local\\\\hermes\\\\tools\\\\python-3.14.7+202****0901-win32-x64\\\\python.exe C:\\\\Users\\\\Пользователь\\\\AppData\\\\Local\\\\JarvisTools\\\\gemini_tts_v3.py {input_path} {output_path}"
