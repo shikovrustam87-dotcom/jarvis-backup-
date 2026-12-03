@@ -159,24 +159,24 @@
       "schedule_display": "every day at 7:55am",
       "repeat": {
         "times": null,
-        "completed": 39
+        "completed": 41
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-24T09:20:55.457205+03:00",
-      "next_run_at": "2026-12-01T07:55:00+03:00",
-      "last_run_at": "2026-11-30T07:56:45.214804+03:00",
+      "next_run_at": "2026-12-03T07:55:00+03:00",
+      "last_run_at": "2026-12-02T07:56:08.669765+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The request no longer fits the model's context window, so the partial response was not continued. Continue in a fresh session (/new; gateway chats are reset automatically).",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T07:56:45.214804+03:00",
-        "detail": "RuntimeError: The request no longer fits the model's context window, so the partial response was not continued. Continue in a fresh session (/new; gateway chats are reset automatically)."
+        "at": "2026-12-02T07:56:08.669765+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 1,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -191,15 +191,15 @@
       "attach_to_session": false,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T07:55:00+03:00",
-        "dispatched_at": "2026-11-30T07:55:59.291586+03:00",
-        "lateness_seconds": 59.3,
+        "scheduled_at": "2026-12-02T07:55:00+03:00",
+        "dispatched_at": "2026-12-02T07:55:44.840116+03:00",
+        "lateness_seconds": 44.8,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "2a992914f57f4348aa352bd83e1b4c5b"
+        "ec6a10493dab4952a3e662d08229469d"
       ],
-      "last_delivery_reached_none": null
+      "last_delivery_reached_none": true
     },
     {
       "id": "429e6958c7fd",
@@ -224,24 +224,24 @@
       "schedule_display": "every day at 10am",
       "repeat": {
         "times": null,
-        "completed": 23
+        "completed": 25
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-06T17:42:01.234994+03:00",
-      "next_run_at": "2026-12-01T10:00:00+03:00",
-      "last_run_at": "2026-11-30T10:01:13.262028+03:00",
-      "last_status": "ok",
-      "last_error": null,
-      "last_delivery_error": null,
+      "next_run_at": "2026-12-03T10:00:00+03:00",
+      "last_run_at": "2026-12-02T17:43:17.126741+03:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-18T10:00:29.158772+03:00",
-        "detail": "ValueError: Model qwen3.5-9b-mtp has a context window of 8,192 tokens, which is below the minimum 64,000 required by Hermes Agent.  Your local server is serving a 8,192-token window.  Start it with at least 64K context (llama.cpp: -c 64000; vLLM: --max-model-len; Ollama: OLLAMA_CONTEXT_LENGTH=64000 or a Modelfile num_ctx), or set model.ollama_num_ctx in config.yaml to the window it really serves (at least 64K)."
+        "at": "2026-12-02T17:43:17.126741+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 0,
+      "failure_streak": 1,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -255,15 +255,16 @@
       "workdir": null,
       "timezone": "Europe/Moscow",
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T10:00:00+03:00",
-        "dispatched_at": "2026-11-30T10:00:59.395285+03:00",
-        "lateness_seconds": 59.4,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-02T10:00:00+03:00",
+        "dispatched_at": "2026-12-02T17:42:47.878995+03:00",
+        "lateness_seconds": 27767.9,
+        "kind": "catch_up"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "2b2cc606c06047fe9e69a48003ab041b"
-      ]
+        "715a3c0be99645d2ba2e37507ce5196d"
+      ],
+      "last_delivery_reached_none": true
     },
     {
       "id": "88baade5bd22",
@@ -345,24 +346,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:14.247879+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:01:23.309879+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:02:56.531603+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,330 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": "live adapter send failed: send_path_degraded; live adapter delivery to telegram:596611073 failed: send_path_degraded; delivery error: Telegram send failed: Timed out (target telegram:596611073); queued text for telegram:596611073 for redelivery once the live adapter reconnects",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,203 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:01:23.309879+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,330 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:02:56.531603+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,203 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 3,
+      "failure_streak": 5,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -377,12 +378,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "f3bed6fe7154429998c492de0598fdd0"
+        "c92e103c5a564d0e91a6a1fe1f49bf4a"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
       },
       "last_delivery_reached_none": true
@@ -474,24 +475,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.749608+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:01:23.573819+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:15:53.261330+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,322 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": "live adapter send failed: send_path_degraded; live adapter delivery to telegram:596611073 failed: send_path_degraded; delivery error: Telegram send failed: Timed out (target telegram:596611073); queued text for telegram:596611073 for redelivery once the live adapter reconnects",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 30,064 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:01:23.573819+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,322 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:15:53.261330+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 30,064 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 2,
+      "failure_streak": 4,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -506,12 +507,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "c265b12a17c549b5b6ca43f9d726adaf"
+        "53a5e0a47f1f4baf96bb9e427cd1f2df"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
       },
       "last_delivery_reached_none": true
@@ -539,24 +540,24 @@
       "schedule_display": "every tuesday 15:15",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.830234+03:00",
-      "next_run_at": "2026-12-01T15:15:00+03:00",
-      "last_run_at": "2026-11-25T18:49:15.305751+03:00",
+      "next_run_at": "2026-12-08T15:15:00+03:00",
+      "last_run_at": "2026-12-01T15:15:58.238527+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 20,609 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-25T18:49:15.305751+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 20,609 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-01T15:15:58.238527+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 1,
+      "failure_streak": 2,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -571,8 +572,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "396db11cf4ed410a90051c1e73127bd6"
-      ]
+        "fbc568e498124b2ea4f842189452d80f"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-12-01T15:15:00+03:00",
+        "dispatched_at": "2026-12-01T15:15:21.846482+03:00",
+        "lateness_seconds": 21.8,
+        "kind": "on_time"
+      }
     },
     {
       "id": "00bb22484928",
@@ -597,20 +604,23 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.920701+03:00",
-      "next_run_at": "2026-12-01T22:00:00+03:00",
-      "last_run_at": "2026-11-30T22:01:49.108132+03:00",
-      "last_status": "ok",
+      "next_run_at": "2026-12-03T22:00:00+03:00",
+      "last_run_at": "2026-12-02T22:07:30.630417+03:00",
+      "last_status": "delivery_failed",
       "last_error": null,
-      "last_delivery_error": null,
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
-      "last_failure": null,
+      "last_failure": {
+        "at": "2026-12-01T22:00:59.707992+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
+      },
       "failure_streak": 0,
       "deliver": "origin",
       "origin": {
@@ -626,14 +636,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "8d01f78eaca6439395f0afeef0b5cee7"
+        "a3bf46e104494b458289e265112ebfa7"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T22:00:00+03:00",
-        "dispatched_at": "2026-11-30T22:00:58.808915+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T22:00:00+03:00",
+        "dispatched_at": "2026-12-02T22:00:07.849038+03:00",
+        "lateness_seconds": 7.8,
         "kind": "on_time"
-      }
+      },
+      "last_delivery_reached_none": true
     },
     {
       "id": "df906ffd3701",
@@ -658,24 +669,24 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 5
+        "completed": 7
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:27.036298+03:00",
-      "next_run_at": "2026-12-01T07:55:00+03:00",
-      "last_run_at": "2026-11-30T07:56:45.618476+03:00",
+      "next_run_at": "2026-12-03T07:55:00+03:00",
+      "last_run_at": "2026-12-02T07:56:16.786924+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,805 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T07:56:45.618476+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,805 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T07:56:16.786924+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 1,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -690,15 +701,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "4831b339ede44441972a5081e814b77b"
+        "51b3198e7d7341219e4fd0bd947736a3"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T07:55:00+03:00",
-        "dispatched_at": "2026-11-30T07:55:59.291586+03:00",
-        "lateness_seconds": 59.3,
+        "scheduled_at": "2026-12-02T07:55:00+03:00",
+        "dispatched_at": "2026-12-02T07:55:44.840116+03:00",
+        "lateness_seconds": 44.8,
         "kind": "on_time"
       },
-      "last_delivery_reached_none": null
+      "last_delivery_reached_none": true
     },
     {
       "id": "7323a879a95f",
@@ -723,24 +734,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.807049+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:01:23.832227+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:02:56.557954+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,348 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,221 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:01:23.832227+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,348 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:02:56.557954+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,221 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 5,
+      "failure_streak": 7,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -755,14 +766,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "f94ac9e5107246f192b536541e108532"
+        "bfc7d6364ab047beb3067f82440fbaf4"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
-      }
+      },
+      "last_delivery_reached_none": true
     },
     {
       "id": "f72170f091c4",
@@ -787,24 +799,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.909121+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:01:23.875395+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:15:53.363317+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,335 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": "live adapter send failed: send_path_degraded; live adapter delivery to telegram:596611073 failed: send_path_degraded; delivery error: Telegram send failed: Timed out (target telegram:596611073); queued text for telegram:596611073 for redelivery once the live adapter reconnects",
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,634 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:01:23.875395+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,335 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:15:53.363317+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,634 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 6,
+      "failure_streak": 8,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -819,12 +831,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "bc3a5653416f40a3b4c17fcef6dfb566"
+        "a9abc033c8df4a868219504cdb141bbd"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
       },
       "last_delivery_reached_none": true
@@ -913,21 +925,24 @@
       "schedule_display": "every tuesday 15:15",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:37.099470+03:00",
-      "next_run_at": "2026-12-01T15:15:00+03:00",
-      "last_run_at": "2026-11-25T18:54:32.907893+03:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-08T15:15:00+03:00",
+      "last_run_at": "2026-12-01T15:16:06.468809+03:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: Model is unloaded.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
-      "last_failure": null,
-      "failure_streak": 0,
+      "last_failure": {
+        "at": "2026-12-01T15:16:06.468809+03:00",
+        "detail": "RuntimeError: Model is unloaded."
+      },
+      "failure_streak": 1,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -942,8 +957,14 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "9c20c810806e4df28f7ce8e4506dc4aa"
-      ]
+        "794cc205e5764189bb594953db4882a6"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-12-01T15:15:00+03:00",
+        "dispatched_at": "2026-12-01T15:15:21.846482+03:00",
+        "lateness_seconds": 21.8,
+        "kind": "on_time"
+      }
     },
     {
       "id": "716e6661e1e8",
@@ -968,24 +989,24 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.245142+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:03:12.131854+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:02:56.312955+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 30,209 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,216 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:03:12.131854+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 30,209 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:02:56.312955+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,216 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 1,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1000,14 +1021,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "401f9ee82eb24b98bdadff0e2c3c1513"
+        "600a92046ac847e288a2fbf1622f68f6"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
-      }
+      },
+      "last_delivery_reached_none": true
     },
     {
       "id": "362e65b11ad7",
@@ -1096,22 +1118,22 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.480352+03:00",
-      "next_run_at": "2026-12-01T22:00:00+03:00",
-      "last_run_at": "2026-11-30T22:02:21.106450+03:00",
-      "last_status": "ok",
+      "next_run_at": "2026-12-03T22:00:00+03:00",
+      "last_run_at": "2026-12-02T22:11:48.004190+03:00",
+      "last_status": "delivery_failed",
       "last_error": null,
-      "last_delivery_error": null,
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-25T21:29:13.687963+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,873 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-01T22:00:51.617347+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
       "failure_streak": 0,
       "deliver": "origin",
@@ -1128,15 +1150,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "a47195b21e0f4e37be87c56875773303"
+        "0d78e653839145b8882c0ff4130fee4e"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T22:00:00+03:00",
-        "dispatched_at": "2026-11-30T22:00:58.808915+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T22:00:00+03:00",
+        "dispatched_at": "2026-12-02T22:00:07.849038+03:00",
+        "lateness_seconds": 7.8,
         "kind": "on_time"
       },
-      "last_delivery_reached_none": null
+      "last_delivery_reached_none": true
     },
     {
       "id": "eeb422685813",
@@ -1161,24 +1183,24 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 5
+        "completed": 7
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.580534+03:00",
-      "next_run_at": "2026-12-01T07:55:00+03:00",
-      "last_run_at": "2026-11-30T07:56:45.594957+03:00",
+      "next_run_at": "2026-12-03T07:55:00+03:00",
+      "last_run_at": "2026-12-02T07:56:04.754339+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 25,763 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
+      "last_delivery_error": "delivery error: Telegram send failed: Timed out (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T07:56:45.594957+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 25,763 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T07:56:04.754339+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 1,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1193,15 +1215,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "804872d3fd7a4edeb73fd764ed372c50"
+        "903ec038c01c4a49a4a69c9a37e777ea"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T07:55:00+03:00",
-        "dispatched_at": "2026-11-30T07:55:59.291586+03:00",
-        "lateness_seconds": 59.3,
+        "scheduled_at": "2026-12-02T07:55:00+03:00",
+        "dispatched_at": "2026-12-02T07:55:44.840116+03:00",
+        "lateness_seconds": 44.8,
         "kind": "on_time"
       },
-      "last_delivery_reached_none": null
+      "last_delivery_reached_none": true
     },
     {
       "id": "e09b656be379",
@@ -1226,24 +1248,24 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 6
+        "completed": 8
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:48.833929+03:00",
-      "next_run_at": "2026-12-01T23:00:00+03:00",
-      "last_run_at": "2026-11-30T23:03:12.147941+03:00",
+      "next_run_at": "2026-12-03T23:00:00+03:00",
+      "last_run_at": "2026-12-02T23:02:56.507991+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 29,041 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
-      "last_delivery_error": null,
+      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,216 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_delivery_error": "delivery error: Telegram send failed: httpx.ConnectError: [Errno 11001] getaddrinfo failed (target telegram:596611073)",
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-30T23:03:12.147941+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 29,041 tokens — well under the 65,536-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-02T23:02:56.507991+03:00",
+        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,216 tokens — well under the 65,536-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 1,
+      "failure_streak": 3,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1258,14 +1280,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "d4779afdfcbf439297458cdccbe20b6d"
+        "ed191871fd624bc89e359faf10ae9a2a"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-30T23:00:00+03:00",
-        "dispatched_at": "2026-11-30T23:00:58.794707+03:00",
-        "lateness_seconds": 58.8,
+        "scheduled_at": "2026-12-02T23:00:00+03:00",
+        "dispatched_at": "2026-12-02T23:00:12.063570+03:00",
+        "lateness_seconds": 12.1,
         "kind": "on_time"
-      }
+      },
+      "last_delivery_reached_none": true
     },
     {
       "id": "4b9c8dc86f88",
@@ -1351,24 +1374,24 @@
       "schedule_display": "15 * * * 2",
       "repeat": {
         "times": null,
-        "completed": 4
+        "completed": 24
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:49.112274+03:00",
-      "next_run_at": "2026-12-01T04:15:00+03:00",
-      "last_run_at": "2026-12-01T03:16:22.448983+03:00",
-      "last_status": "ok",
-      "last_error": null,
+      "next_run_at": "2026-12-08T00:15:00+03:00",
+      "last_run_at": "2026-12-01T23:15:37.933734+03:00",
+      "last_status": "error",
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-25T21:29:12.728762+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,850 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-01T23:15:37.933734+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 0,
+      "failure_streak": 13,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1383,12 +1406,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "9b733b88b2a44c189902ec18723223c2"
+        "4586b03197f746eaa62b3988f9248751"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-01T03:15:00+03:00",
-        "dispatched_at": "2026-12-01T03:15:58.699799+03:00",
-        "lateness_seconds": 58.7,
+        "scheduled_at": "2026-12-01T23:15:00+03:00",
+        "dispatched_at": "2026-12-01T23:15:22.153278+03:00",
+        "lateness_seconds": 22.2,
         "kind": "on_time"
       }
     },
@@ -1415,24 +1438,24 @@
       "schedule_display": "every tuesday 15:15",
       "repeat": {
         "times": null,
-        "completed": 0
+        "completed": 1
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:49.372990+03:00",
-      "next_run_at": "2026-12-01T15:15:00+03:00",
-      "last_run_at": "2026-11-25T21:29:13.367284+03:00",
+      "next_run_at": "2026-12-08T15:15:00+03:00",
+      "last_run_at": "2026-12-01T15:16:06.218036+03:00",
       "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,852 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "last_error": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model.",
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
-        "at": "2026-11-25T21:29:13.367284+03:00",
-        "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 28,852 tokens — well under the 170,240-token window Hermes knows for qwen3.5-9b-mtp — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs qwen3.5-9b-mtp with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
+        "at": "2026-12-01T15:16:06.218036+03:00",
+        "detail": "RuntimeError: HTTP 400: Failed to load model \"qwen3.5-9b-mtp\". Error: Failed to load model."
       },
-      "failure_streak": 1,
+      "failure_streak": 2,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1447,9 +1470,15 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "34cfbe72c44c450283214b206fa452ed"
-      ]
+        "d6ec0b7c5021480dab752998910ac79f"
+      ],
+      "last_dispatch": {
+        "scheduled_at": "2026-12-01T15:15:00+03:00",
+        "dispatched_at": "2026-12-01T15:15:21.846482+03:00",
+        "lateness_seconds": 21.8,
+        "kind": "on_time"
+      }
     }
   ],
-  "updated_at": "2026-12-01T03:16:23.174054+03:00"
+  "updated_at": "2026-12-02T23:16:15.404811+03:00"
 }
