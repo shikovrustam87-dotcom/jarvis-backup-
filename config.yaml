@@ -201,7 +201,7 @@ memory:
   user_char_limit: 1375
   user_profile_enabled: true
 model:
-  default: huihui-qwen3.8-27b-abliterated
+  default: huihui-qwen3.5-35b-a3b-abliterated-i1
   provider: lmstudio
   base_url: http://127.0.0.1:1234/v1
   api_mode: chat_completions
