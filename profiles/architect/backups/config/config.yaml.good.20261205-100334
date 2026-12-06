@@ -1,4 +1,4 @@
-_config_version: 51
+_config_version: 56
 database:
   journal_mode: wal
 runtime:
@@ -7,19 +7,12 @@ attachments:
   storage: hermes-home
 plugins:
   enabled:
-    - 0bull
-    - account-pool
-    - acedatacloud-media
-    - adaption
-    - adwhispr
     - disk-cleanup
-    - jarvis-switch
-    - obsidian-jarvis
     - security-guidance
   clone_timeout_seconds: 300
   disabled: []
 model:
-  default: anthropic/claude-sonnet-4-6
+  default: deepseek-v4-pro
   provider: aitunnel
   base_url: https://api.aitunnel.ru/v1
 kanban:
@@ -39,8 +32,6 @@ terminal:
   container_persistent: true
 browser:
   inactivity_timeout: 120
-  extension_control:
-    enabled: false
 tool_loop_guardrails:
   warnings_enabled: true
   hard_stop_enabled: false
@@ -88,9 +79,9 @@ streaming:
 skills:
   creation_nudge_interval: 15
 agent:
-  max_turns: 50
+  max_turns: 150
   verbose: false
-  reasoning_effort: ultra
+  reasoning_effort: medium
   service_tier: ''
   fast_auto_seconds: 60
   personalities: {}
@@ -153,34 +144,24 @@ platform_toolsets:
     - vision
     - web
     - x_search
-    - acedatacloud-face
   telegram:
     - hermes-telegram
-    - acedatacloud-face
   discord:
     - hermes-discord
-    - acedatacloud-face
   whatsapp:
     - hermes-whatsapp
-    - acedatacloud-face
   slack:
     - hermes-slack
-    - acedatacloud-face
   signal:
     - hermes-signal
-    - acedatacloud-face
   qqbot:
     - hermes-qqbot
-    - acedatacloud-face
   yuanbao:
     - hermes-yuanbao
-    - acedatacloud-face
   teams:
     - hermes-teams
-    - acedatacloud-face
   google_chat:
     - hermes-google_chat
-    - acedatacloud-face
 stt:
   provider: groq
   enabled: true
@@ -217,8 +198,6 @@ display:
   show_reasoning: false
   tool_progress: false
   interim_assistant_messages: false
-  in_app_tours: true
-  in_app_tips: true
 telemetry:
   shared_metrics:
     enabled: false
@@ -240,12 +219,6 @@ tts:
     voice: ru-RU-DmitryNeural
     speed: 1.0
   provider: edge
-  providers:
-    sapi:
-      type: command
-      format: wav
-      voice_compatible: false
-      command: C:/Users/Пользователь/AppData/Local/hermes/installs/d28855c3bf87b9b6/environments/4bb31d1577bc47f6b2f700f40f44aa76/venv/Scripts/python.exe C:/Users/Пользователь/AppData/Local/hermes/tools/tts_sapi.py {input_path} {output_path}
 voice:
   auto_tts: true
 command_allowlist:

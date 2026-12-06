@@ -1,4 +1,4 @@
-_config_version: 51
+_config_version: 56
 database:
   journal_mode: wal
 runtime:
@@ -19,7 +19,7 @@ plugins:
   clone_timeout_seconds: 300
   disabled: []
 model:
-  default: openai/gpt-5.5
+  default: anthropic/claude-sonnet-4-6
   provider: aitunnel
   base_url: https://api.aitunnel.ru/v1
 kanban:
@@ -39,8 +39,6 @@ terminal:
   container_persistent: true
 browser:
   inactivity_timeout: 120
-  extension_control:
-    enabled: false
 tool_loop_guardrails:
   warnings_enabled: true
   hard_stop_enabled: false
@@ -235,7 +233,6 @@ updates:
 onboarding:
   seen:
     busy_input_prompt: true
-    profile_build_offered: true
 tts:
   edge:
     voice: ru-RU-DmitryNeural
@@ -250,7 +247,6 @@ tts:
 voice:
   auto_tts: true
 command_allowlist:
-  - access to Hermes secrets (Windows path)
   - script execution via -e/-c flag
 known_plugin_toolsets:
   cli:

@@ -1,4 +1,4 @@
-_config_version: 54
+_config_version: 56
 agent:
   fast_auto_seconds: 60
   max_turns: 90

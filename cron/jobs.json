@@ -159,24 +159,24 @@
       "schedule_display": "every day at 7:55am",
       "repeat": {
         "times": null,
-        "completed": 43
+        "completed": 44
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-10-24T09:20:55.457205+03:00",
-      "next_run_at": "2026-12-05T07:55:00+03:00",
-      "last_run_at": "2026-12-04T08:59:14.681824+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,381 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-12-06T07:55:00+03:00",
+      "last_run_at": "2026-12-05T08:08:02.954734+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-04T08:59:14.681824+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 22,381 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 5,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -191,13 +191,13 @@
       "attach_to_session": false,
       "fire_claim": null,
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T07:55:00+03:00",
-        "dispatched_at": "2026-12-04T07:55:18.191364+03:00",
-        "lateness_seconds": 18.2,
+        "scheduled_at": "2026-12-05T07:55:00+03:00",
+        "dispatched_at": "2026-12-05T07:55:13.020897+03:00",
+        "lateness_seconds": 13.0,
         "kind": "on_time"
       },
       "canonical_completions": [
-        "5eb9d18b703744089e1aa88e20836d8c"
+        "eb28e810c71f4176b13e83056e3e9a28"
       ],
       "last_delivery_reached_none": null
     },
@@ -224,24 +224,24 @@
       "schedule_display": "every day at 10am",
       "repeat": {
         "times": null,
-        "completed": 27
+        "completed": 28
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-06T17:42:01.234994+03:00",
-      "next_run_at": "2026-12-05T10:00:00+03:00",
-      "last_run_at": "2026-12-04T10:30:31.051367+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: HTTP 400: Failed to load model \"huihui-qwen3.8-27b-abliterated\". Error: Engine protocol startup was aborted.",
+      "next_run_at": "2026-12-06T10:00:00+03:00",
+      "last_run_at": "2026-12-05T10:08:41.589762+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-04T10:30:31.051367+03:00",
         "detail": "RuntimeError: HTTP 400: Failed to load model \"huihui-qwen3.8-27b-abliterated\". Error: Engine protocol startup was aborted."
       },
-      "failure_streak": 1,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -255,14 +255,14 @@
       "workdir": null,
       "timezone": "Europe/Moscow",
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T10:00:00+03:00",
-        "dispatched_at": "2026-12-04T10:00:18.266497+03:00",
-        "lateness_seconds": 18.3,
-        "kind": "on_time"
+        "scheduled_at": "2026-12-05T10:00:00+03:00",
+        "dispatched_at": "2026-12-05T10:05:07.993524+03:00",
+        "lateness_seconds": 308.0,
+        "kind": "late"
       },
       "fire_claim": null,
       "canonical_completions": [
-        "75d9f4632b8b40b1a71902977015e0de"
+        "f6aa30db3753448e8cf91bea925fa289"
       ],
       "last_delivery_reached_none": null
     },
@@ -346,15 +346,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:14.247879+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:07:10.152230+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:02:41.729772+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -378,12 +378,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "2afe00d677814f5b90cc0f33a8418adc"
+        "2efc64f27aea4fb280ef8dd4dbaba25b"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -411,15 +411,15 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:17.917947+03:00",
-      "next_run_at": "2026-12-05T09:00:00+03:00",
-      "last_run_at": "2026-11-28T09:21:33.135424+03:00",
+      "next_run_at": "2026-12-12T09:00:00+03:00",
+      "last_run_at": "2026-12-05T09:17:41.120831+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -443,12 +443,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "bd0ddfd38e8a4b3c9841708f3e9de597"
+        "36db5c989e7b45f8af0cdc4cb0b4c42d"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+03:00",
-        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
-        "lateness_seconds": 23.1,
+        "scheduled_at": "2026-12-05T09:00:00+03:00",
+        "dispatched_at": "2026-12-05T09:00:13.058823+03:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       }
     },
@@ -475,15 +475,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.749608+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:20:43.143570+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:11:57.677350+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -507,12 +507,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "03826490babe43718b53be10ce30937a"
+        "bede952b3efa4891b29898fe27ffbcf6"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -604,15 +604,15 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:26.920701+03:00",
-      "next_run_at": "2026-12-05T22:00:00+03:00",
-      "last_run_at": "2026-12-04T22:08:02.135402+03:00",
+      "next_run_at": "2026-12-06T22:00:00+03:00",
+      "last_run_at": "2026-12-05T22:07:15.113564+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -636,12 +636,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "13c171e0feeb4efb8695a8c923faa454"
+        "d3bec35eb76e461bae7c061907004aab"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T22:00:00+03:00",
-        "dispatched_at": "2026-12-04T22:00:19.069291+03:00",
-        "lateness_seconds": 19.1,
+        "scheduled_at": "2026-12-05T22:00:00+03:00",
+        "dispatched_at": "2026-12-05T22:00:57.365505+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -669,24 +669,24 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 9
+        "completed": 10
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:48:27.036298+03:00",
-      "next_run_at": "2026-12-05T07:55:00+03:00",
-      "last_run_at": "2026-12-04T08:59:14.611777+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,198 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-12-06T07:55:00+03:00",
+      "last_run_at": "2026-12-05T07:59:14.283049+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-04T08:59:14.611777+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,198 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 5,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -701,12 +701,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "20510215c9084447acde8c87359cb402"
+        "ef8585bc50124ba6b47333cbae7f85d9"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T07:55:00+03:00",
-        "dispatched_at": "2026-12-04T07:55:18.191364+03:00",
-        "lateness_seconds": 18.2,
+        "scheduled_at": "2026-12-05T07:55:00+03:00",
+        "dispatched_at": "2026-12-05T07:55:13.020897+03:00",
+        "lateness_seconds": 13.0,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -734,15 +734,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.807049+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:27:21.605902+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:06:19.596840+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -766,12 +766,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "406ad4c5651c4ad7b6e8be0d3a5fe45c"
+        "c758e398586d41c783857fd3c4308696"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -799,15 +799,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:36.909121+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:08:12.443108+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:06:13.832561+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -831,12 +831,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "5990ac6f03c54094ba0d1d222fc7da32"
+        "45595e895e3041ea90f4dc218e86dbc0"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -864,15 +864,15 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T18:53:37.001794+03:00",
-      "next_run_at": "2026-12-05T09:00:00+03:00",
-      "last_run_at": "2026-11-28T09:14:43.543899+03:00",
+      "next_run_at": "2026-12-12T09:00:00+03:00",
+      "last_run_at": "2026-12-05T09:01:15.191855+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -893,12 +893,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "9fcbf21c00ba422d9d279263fd72db0a"
+        "55f279885007474ab7a231faa283f740"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+03:00",
-        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
-        "lateness_seconds": 23.1,
+        "scheduled_at": "2026-12-05T09:00:00+03:00",
+        "dispatched_at": "2026-12-05T09:00:13.058823+03:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       }
     },
@@ -989,15 +989,15 @@
       "schedule_display": "every day at 23:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.245142+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:03:56.141929+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:05:49.676278+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1021,12 +1021,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "51f0f3fdedb24245a1b4d0bc2e80b15d"
+        "be176f07dc5e4357ac39f6d1b03d59c3"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1054,15 +1054,15 @@
       "schedule_display": "every saturday 09:00",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.363611+03:00",
-      "next_run_at": "2026-12-05T09:00:00+03:00",
-      "last_run_at": "2026-11-28T09:24:01.137412+03:00",
+      "next_run_at": "2026-12-12T09:00:00+03:00",
+      "last_run_at": "2026-12-05T09:07:37.676243+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1086,12 +1086,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "c7adab73cc61492786723ba6b080756e"
+        "82f8c7d212e04ec7819177f1a6b0e432"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+03:00",
-        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
-        "lateness_seconds": 23.1,
+        "scheduled_at": "2026-12-05T09:00:00+03:00",
+        "dispatched_at": "2026-12-05T09:00:13.058823+03:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       }
     },
@@ -1118,15 +1118,15 @@
       "schedule_display": "every day at 22:00",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.480352+03:00",
-      "next_run_at": "2026-12-05T22:00:00+03:00",
-      "last_run_at": "2026-12-04T22:05:13.245342+03:00",
+      "next_run_at": "2026-12-06T22:00:00+03:00",
+      "last_run_at": "2026-12-05T22:05:56.698944+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1150,12 +1150,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "d270dac73f61435bad717719cf0f60e3"
+        "86216d68b0614ae7898dcc3bc7a091d5"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T22:00:00+03:00",
-        "dispatched_at": "2026-12-04T22:00:19.069291+03:00",
-        "lateness_seconds": 19.1,
+        "scheduled_at": "2026-12-05T22:00:00+03:00",
+        "dispatched_at": "2026-12-05T22:00:57.365505+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1183,24 +1183,24 @@
       "schedule_display": "every day at 07:55am",
       "repeat": {
         "times": null,
-        "completed": 9
+        "completed": 10
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:23:31.580534+03:00",
-      "next_run_at": "2026-12-05T07:55:00+03:00",
-      "last_run_at": "2026-12-04T08:59:15.411695+03:00",
-      "last_status": "error",
-      "last_error": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,206 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting.",
+      "next_run_at": "2026-12-06T07:55:00+03:00",
+      "last_run_at": "2026-12-05T07:59:00.442923+03:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "last_delivery_unverified": null,
       "last_failure": {
         "at": "2026-12-04T08:59:15.411695+03:00",
         "detail": "RuntimeError: The model server rejected this request as too large, but this conversation is only about 21,206 tokens — well under the 130,048-token window Hermes knows for huihui-qwen3.8-27b-abliterated — so shrinking it would not help. Another request on the same server (for example a background memory review from an earlier session) was probably holding its capacity, or the server runs huihui-qwen3.8-27b-abliterated with a smaller window than Hermes assumes. Wait a moment and send /retry; if it keeps happening, check the server's context setting."
       },
-      "failure_streak": 5,
+      "failure_streak": 0,
       "deliver": "origin",
       "origin": {
         "platform": "telegram",
@@ -1215,12 +1215,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "3a32a9af6ca5464aa29e48d52b733493"
+        "b92cc6cd7c2d43bbb3f2f74333e1633b"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T07:55:00+03:00",
-        "dispatched_at": "2026-12-04T07:55:18.191364+03:00",
-        "lateness_seconds": 18.2,
+        "scheduled_at": "2026-12-05T07:55:00+03:00",
+        "dispatched_at": "2026-12-05T07:55:13.020897+03:00",
+        "lateness_seconds": 13.0,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1248,15 +1248,15 @@
       "schedule_display": "0 23 * * *",
       "repeat": {
         "times": null,
-        "completed": 10
+        "completed": 11
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:48.833929+03:00",
-      "next_run_at": "2026-12-05T23:00:00+03:00",
-      "last_run_at": "2026-12-04T23:02:34.935085+03:00",
+      "next_run_at": "2026-12-06T23:00:00+03:00",
+      "last_run_at": "2026-12-05T23:09:45.547562+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1280,12 +1280,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "49e26f00db36426494ddba870875815f"
+        "c76be30df89d45b9bc1a8ee7010ca0e3"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-12-04T23:00:00+03:00",
-        "dispatched_at": "2026-12-04T23:00:12.962594+03:00",
-        "lateness_seconds": 13.0,
+        "scheduled_at": "2026-12-05T23:00:00+03:00",
+        "dispatched_at": "2026-12-05T23:00:57.397142+03:00",
+        "lateness_seconds": 57.4,
         "kind": "on_time"
       },
       "last_delivery_reached_none": null
@@ -1313,15 +1313,15 @@
       "schedule_display": "0 9 * * 6",
       "repeat": {
         "times": null,
-        "completed": 1
+        "completed": 2
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-11-25T21:27:48.935636+03:00",
-      "next_run_at": "2026-12-05T09:00:00+03:00",
-      "last_run_at": "2026-11-28T09:12:15.581031+03:00",
+      "next_run_at": "2026-12-12T09:00:00+03:00",
+      "last_run_at": "2026-12-05T09:22:09.588651+03:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -1342,12 +1342,12 @@
       "timezone": "Europe/Moscow",
       "fire_claim": null,
       "canonical_completions": [
-        "2cdb498bc570412bb8dda5378dd014d1"
+        "74cece3ab2734d908f6fb901fac727fb"
       ],
       "last_dispatch": {
-        "scheduled_at": "2026-11-28T09:00:00+03:00",
-        "dispatched_at": "2026-11-28T09:00:23.085063+03:00",
-        "lateness_seconds": 23.1,
+        "scheduled_at": "2026-12-05T09:00:00+03:00",
+        "dispatched_at": "2026-12-05T09:00:13.058823+03:00",
+        "lateness_seconds": 13.1,
         "kind": "on_time"
       }
     },
@@ -1480,5 +1480,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-04T23:27:22.192715+03:00"
+  "updated_at": "2026-12-05T23:11:58.175827+03:00"
 }
