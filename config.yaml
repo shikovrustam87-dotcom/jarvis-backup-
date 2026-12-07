@@ -429,7 +429,7 @@ tts:
     length_scale: 1.05
     noise_scale: 0.75
     noise_w_scale: 0.9
-  provider: piper
+  provider: silero
   providers:
     gemini:
       command: "C:\\\\Users\\\\Пользователь\\\\AppData\\\\Local\\\\hermes\\\\tools\\\\python-3.14.7+202****0901-win32-x64\\\\python.exe C:\\\\Users\\\\Пользователь\\\\AppData\\\\Local\\\\JarvisTools\\\\gemini_tts_v3.py {input_path} {output_path}"
@@ -448,6 +448,10 @@ tts:
       format: wav
       type: command
       voice_compatible: false
+    silero:
+      type: command
+      command: C:\tts\venv\Scripts\python.exe C:\tts\silero_client.py {input_path} {output_path}
+      output_format: wav
   yandex:
     command: "C:/Users/Пользователь/AppData/Local/hermes/tools/python-3.14.9+20261021-win32-x64/python.exe C:/Users/Пользователь/AppData/Local/JarvisTools/yandex_tts_ermil.py {input_path} {output_path}"
     format: mp3
