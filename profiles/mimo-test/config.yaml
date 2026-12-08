@@ -9,6 +9,7 @@ plugins:
   enabled:
     - disk-cleanup
     - hermes-dpapi-secrets
+    - hermes-mobile-app-connector
     - hermes-resetwatch
     - kanban-graph
     - memory-wiki
@@ -374,3 +375,5 @@ hooks:
 hooks_auto_accept: true
 web:
   search_backend: ddgs
+_default_plugins_installed:
+  - hermes-mobile-app-connector

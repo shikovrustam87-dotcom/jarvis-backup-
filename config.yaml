@@ -294,6 +294,7 @@ plugins:
     - disk-cleanup
     - hermes-browser-extension
     - hermes-dpapi-secrets
+    - hermes-mobile-app-connector
     - hermes-psfn-avatar
     - hermes-resetwatch
     - intents-pay
@@ -483,3 +484,5 @@ gateway:
   multiplex_profiles: true
 sessions:
   auto_prune: true
+_default_plugins_installed:
+  - hermes-mobile-app-connector

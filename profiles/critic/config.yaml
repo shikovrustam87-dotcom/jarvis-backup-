@@ -13,6 +13,7 @@ plugins:
     - adaption
     - adwhispr
     - disk-cleanup
+    - hermes-mobile-app-connector
     - jarvis-switch
     - obsidian-jarvis
     - security-guidance
@@ -305,3 +306,5 @@ fallback_providers:
     model: reflection/beam-1.0-501b-a23b:free
   - provider: nous
     model: upstage/solar-mini4:free
+_default_plugins_installed:
+  - hermes-mobile-app-connector

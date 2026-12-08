@@ -8,6 +8,7 @@ attachments:
 plugins:
   enabled:
     - disk-cleanup
+    - hermes-mobile-app-connector
     - security-guidance
   clone_timeout_seconds: 300
   disabled: []
@@ -278,3 +279,5 @@ fallback_providers:
     model: reflection/beam-1.0-501b-a23b:free
   - provider: nous
     model: upstage/solar-mini4:free
+_default_plugins_installed:
+  - hermes-mobile-app-connector

@@ -70,5 +70,17 @@
     "pinned": true,
     "revision": "c1651a401370013493903883d7ec4a1c90731b41",
     "source": "https://github.com/Yicheng-Mark/hermes-dpapi-secrets"
+  },
+  "hermes-mobile-app-connector": {
+    "catalog": {
+      "name": "hermes-mobile-app-connector",
+      "pin": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
+      "repo": "https://github.com/NousResearch/hermes-official-plugins",
+      "sha": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
+      "tier": "official"
+    },
+    "pinned": true,
+    "revision": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
+    "source": "https://github.com/NousResearch/hermes-official-plugins#hermes-mobile-app-connector"
   }
 }
