@@ -299,6 +299,7 @@ plugins:
     - hermes-resetwatch
     - intents-pay
     - kanban-graph
+    - mem0
     - memory-wiki
     - omh
     - open-generative
