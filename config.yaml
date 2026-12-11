@@ -291,6 +291,8 @@ plugins:
     - advanced-delegation
     - agent-importers
     - appflowy
+    - blender
+    - cron_providers/chronos
     - disk-cleanup
     - hermes-browser-extension
     - hermes-dpapi-secrets
@@ -299,17 +301,36 @@ plugins:
     - hermes-resetwatch
     - intents-pay
     - kanban-graph
+    - langfuse
     - mem0
     - memory-wiki
+    - mnemosyne-dashboard
     - omh
     - open-generative
     - open-whispr
+    - phone-harness
     - provider-status
+    - security-guidance
+    - sonjari
     - voice-studio
   entries:
     omh:
       settings:
         omh_home: ~/.omh
+    look-at-this:
+      settings:
+        include_full_tree_by_default: true
+        max_tree_elements: 999
+    phone-harness:
+      settings:
+        classifier_auto_run: true
+    provider-status:
+      settings:
+        discord_show_cache_hit: true
+        discord_show_tool: true
+        discord_show_model: true
+        discord_show_latency: true
+        discord_show_totals: true
 prompt_caching:
   cache_ttl: 5m
 providers:
@@ -469,6 +490,7 @@ voice:
   auto_tts: true
   barge_in: false
   voice_chat_mode: chained
+  max_recording_seconds: 515
 wake_word:
   confirmation_frames: 3
   enabled: false
@@ -487,3 +509,14 @@ sessions:
   auto_prune: true
 _default_plugins_installed:
   - hermes-mobile-app-connector
+mcp_servers:
+  airtable:
+    url: https://mcp.airtable.com/mcp
+    auth: oauth
+    enabled: true
+  algolia:
+    url: https://mcp.algolia.com/mcp
+    auth: oauth
+    enabled: true
+_left_core_installed:
+  - langfuse
