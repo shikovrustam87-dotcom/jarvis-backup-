@@ -51,6 +51,7 @@ command_allowlist:
   - force kill processes (taskkill /F)
   - in-place edit of Hermes config/env
   - overwrite project env/config file
+  - plugin_rule:phone_exec
   - recursive delete
   - script execution via -e/-c flag
   - stop/restart hermes gateway (kills running agents)
@@ -208,6 +209,7 @@ model:
 onboarding:
   seen:
     busy_input_prompt: true
+    tool_progress_prompt: true
 platform_toolsets:
   cli:
     - a2a
