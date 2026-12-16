@@ -1,9 +1,9 @@
 {
-  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\architect\\logs\\curator\\20261207-222644",
-  "last_run_at": "2026-12-07T22:26:44.364814+00:00",
-  "last_run_duration_seconds": 0.459433,
+  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\architect\\logs\\curator\\20261215-193356",
+  "last_run_at": "2026-12-15T19:33:56.025946+00:00",
+  "last_run_duration_seconds": 0.505061,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 7
+  "run_count": 8
 }
