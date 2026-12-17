@@ -1,4 +1,4 @@
-_config_version: 56
+_config_version: 59
 database:
   journal_mode: wal
 runtime:
@@ -13,10 +13,13 @@ plugins:
     - adaption
     - adwhispr
     - disk-cleanup
+    - google
     - hermes-mobile-app-connector
     - jarvis-switch
     - obsidian-jarvis
+    - qqbot
     - security-guidance
+    - weixin
   clone_timeout_seconds: 300
   disabled: []
 model:
@@ -201,8 +204,7 @@ stt:
 code_execution:
   timeout: 300
   max_tool_calls: 50
-delegation:
-  max_iterations: 250
+delegation: {}
 display:
   compact: false
   cleanup_progress: false
@@ -247,6 +249,7 @@ tts:
       command: C:/Users/Пользователь/AppData/Local/hermes/installs/d28855c3bf87b9b6/environments/4bb31d1577bc47f6b2f700f40f44aa76/venv/Scripts/python.exe C:/Users/Пользователь/AppData/Local/hermes/tools/tts_sapi.py {input_path} {output_path}
 voice:
   auto_tts: true
+  voice_chat_mode: chained
 command_allowlist:
   - script execution via -e/-c flag
 known_plugin_toolsets:
@@ -306,3 +309,7 @@ fallback_providers:
     model: upstage/solar-mini4:free
 _default_plugins_installed:
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+_left_core_installed:
+  - google

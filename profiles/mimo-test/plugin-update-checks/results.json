@@ -1,13 +1,28 @@
 [
   {
+    "name": "google",
+    "class": "catalog",
+    "current": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "latest": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "update_available": false,
+    "needs_fixing": null,
+    "min_hermes": ">=0.23.6",
+    "reason": "",
+    "checked_install": {
+      "source": "https://github.com/NousResearch/hermes-official-plugins#google",
+      "revision": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "pinned": true
+    }
+  },
+  {
     "name": "hermes-mobile-app-connector",
     "class": "catalog",
     "current": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
-    "latest": null,
-    "update_available": null,
+    "latest": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+    "update_available": true,
     "needs_fixing": null,
-    "min_hermes": null,
-    "reason": "catalog entry is unavailable; installed pin retained",
+    "min_hermes": ">=0.23.6",
+    "reason": "",
     "checked_install": {
       "source": "https://github.com/NousResearch/hermes-official-plugins#hermes-mobile-app-connector",
       "revision": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
@@ -17,16 +32,57 @@
   {
     "name": "openviking",
     "class": "catalog",
-    "current": "e855796c83f9eb575d9b0f3082926660730f6a63",
-    "latest": "e855796c83f9eb575d9b0f3082926660730f6a63",
+    "current": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
+    "latest": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
     "update_available": false,
     "needs_fixing": null,
-    "min_hermes": ">=0.21.4",
+    "min_hermes": ">=0.21.6",
     "reason": "",
     "checked_install": {
       "source": "https://github.com/volcengine/OpenViking#examples/hermes-plugin",
-      "revision": "e855796c83f9eb575d9b0f3082926660730f6a63",
+      "revision": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
       "pinned": true
     }
+  },
+  {
+    "name": "qqbot",
+    "class": "catalog",
+    "current": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "latest": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "update_available": false,
+    "needs_fixing": null,
+    "min_hermes": ">=0.23.4",
+    "reason": "",
+    "checked_install": {
+      "source": "https://github.com/NousResearch/hermes-official-plugins#qqbot",
+      "revision": "a2cd37a61a887b9f82125be046bb7e096e349610",
+      "pinned": true
+    }
+  },
+  {
+    "name": "weixin",
+    "class": "catalog",
+    "current": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "latest": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "update_available": false,
+    "needs_fixing": null,
+    "min_hermes": ">=0.22.3",
+    "reason": "",
+    "checked_install": {
+      "source": "https://github.com/NousResearch/hermes-official-plugins#weixin",
+      "revision": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+      "pinned": true
+    }
+  },
+  {
+    "name": "deepgram-voice",
+    "class": "pip",
+    "current": "0.1.0",
+    "latest": null,
+    "update_available": null,
+    "needs_fixing": null,
+    "min_hermes": null,
+    "reason": "unknown (not on PyPI)",
+    "checked_install": null
   }
 ]

@@ -1,4 +1,4 @@
-_config_version: 56
+_config_version: 59
 database:
   journal_mode: wal
 runtime:
@@ -8,6 +8,7 @@ attachments:
 plugins:
   enabled:
     - disk-cleanup
+    - google
     - hermes-dpapi-secrets
     - hermes-mobile-app-connector
     - hermes-resetwatch
@@ -16,7 +17,9 @@ plugins:
     - mnemosyne-dashboard
     - obsidian-jarvis
     - openviking
+    - qqbot
     - security-guidance
+    - weixin
   clone_timeout_seconds: 300
   disabled:
     - 0bull
@@ -294,6 +297,7 @@ tts:
     voice: 9cc9f84a0e6c461bab1ab3c045d52240
 voice:
   auto_tts: true
+  voice_chat_mode: chained
 command_allowlist:
   - access to Hermes secrets (Windows path)
   - cua:bring_to_front:background
@@ -376,4 +380,7 @@ hooks_auto_accept: true
 web:
   search_backend: ddgs
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin

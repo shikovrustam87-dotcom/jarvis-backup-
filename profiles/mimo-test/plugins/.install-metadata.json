@@ -1,4 +1,16 @@
 {
+  "google": {
+    "catalog": {
+      "name": "google",
+      "pin": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "repo": "https://github.com/NousResearch/hermes-official-plugins",
+      "sha": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "tier": "official"
+    },
+    "pinned": true,
+    "revision": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "source": "https://github.com/NousResearch/hermes-official-plugins#google"
+  },
   "hermes-mobile-app-connector": {
     "catalog": {
       "name": "hermes-mobile-app-connector",
@@ -14,13 +26,37 @@
   "openviking": {
     "catalog": {
       "name": "openviking",
-      "pin": "e855796c83f9eb575d9b0f3082926660730f6a63",
+      "pin": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
       "repo": "https://github.com/volcengine/OpenViking",
-      "sha": "e855796c83f9eb575d9b0f3082926660730f6a63",
+      "sha": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
       "tier": "community"
     },
     "pinned": true,
-    "revision": "e855796c83f9eb575d9b0f3082926660730f6a63",
+    "revision": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
     "source": "https://github.com/volcengine/OpenViking#examples/hermes-plugin"
+  },
+  "qqbot": {
+    "catalog": {
+      "name": "qqbot",
+      "pin": "a2cd37a61a887b9f82125be046bb7e096e349610",
+      "repo": "https://github.com/NousResearch/hermes-official-plugins",
+      "sha": "a2cd37a61a887b9f82125be046bb7e096e349610",
+      "tier": "official"
+    },
+    "pinned": true,
+    "revision": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "source": "https://github.com/NousResearch/hermes-official-plugins#qqbot"
+  },
+  "weixin": {
+    "catalog": {
+      "name": "weixin",
+      "pin": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+      "repo": "https://github.com/NousResearch/hermes-official-plugins",
+      "sha": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+      "tier": "official"
+    },
+    "pinned": true,
+    "revision": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "source": "https://github.com/NousResearch/hermes-official-plugins#weixin"
   }
 }

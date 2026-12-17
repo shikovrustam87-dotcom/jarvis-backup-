@@ -1,7 +1,7 @@
 {
   "catalog_name": "openviking",
   "repo": "https://github.com/volcengine/OpenViking",
-  "sha": "e855796c83f9eb575d9b0f3082926660730f6a63",
+  "sha": "69cfdc1d3f2d37791df9051e500a64a8beae72ee",
   "tier": "community",
-  "installed_at": "2026-11-04T15:47:10Z"
+  "installed_at": "2026-12-16T20:06:27Z"
 }

@@ -1,4 +1,4 @@
-_config_version: 56
+_config_version: 59
 agent:
   fast_auto_seconds: 60
   max_turns: 90
@@ -297,6 +297,7 @@ plugins:
     - cron_providers/chronos
     - deepgram-voice
     - disk-cleanup
+    - google
     - hermes-browser-extension
     - hermes-dpapi-secrets
     - hermes-mobile-app-connector
@@ -313,11 +314,13 @@ plugins:
     - open-whispr
     - phone-harness
     - provider-status
+    - qqbot
     - security-guidance
     - sonjari
     - td
     - telegram-business
     - voice-studio
+    - weixin
   entries:
     omh:
       settings:
@@ -516,7 +519,10 @@ gateway:
 sessions:
   auto_prune: true
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
 mcp_servers:
   airtable:
     url: https://mcp.airtable.com/mcp
