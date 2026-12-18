@@ -1,0 +1,31 @@
+[
+  {
+    "session_id": "proc_79fa9522229a",
+    "command": "notepad \"$LOCALAPPDATA/hermes/.env\"",
+    "pid": 23796,
+    "pid_scope": "host",
+    "host_start_time": 179753619215,
+    "systemd_unit": "",
+    "wsl_chain": false,
+    "cwd": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\critic",
+    "started_at": 1797536335.7177217,
+    "task_id": "profile:critic:session:agent:critic:local:dm:20261021_214945_df7d90",
+    "owner_task_id": "20261021_214945_df7d90",
+    "session_key": "agent:critic:local:dm:20261021_214945_df7d90",
+    "watcher_platform": "",
+    "watcher_chat_id": "",
+    "watcher_user_id": "",
+    "watcher_user_name": "",
+    "watcher_thread_id": "",
+    "watcher_message_id": "",
+    "watcher_interval": 0,
+    "parent_session_id": "20261021_214945_df7d90",
+    "notify_on_complete": true,
+    "completion_output_chars": 0,
+    "watch_patterns": [],
+    "heartbeat_seconds": 0,
+    "persist_on_release": false,
+    "output_log": "",
+    "owner_pid": 22104
+  }
+]

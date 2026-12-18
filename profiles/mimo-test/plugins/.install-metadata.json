@@ -2,13 +2,13 @@
   "google": {
     "catalog": {
       "name": "google",
-      "pin": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "pin": "4ddf7c2c7ed6d4664e7c17b24f17c20e94225116",
       "repo": "https://github.com/NousResearch/hermes-official-plugins",
-      "sha": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "sha": "4ddf7c2c7ed6d4664e7c17b24f17c20e94225116",
       "tier": "official"
     },
     "pinned": true,
-    "revision": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "revision": "4ddf7c2c7ed6d4664e7c17b24f17c20e94225116",
     "source": "https://github.com/NousResearch/hermes-official-plugins#google"
   },
   "hermes-mobile-app-connector": {
