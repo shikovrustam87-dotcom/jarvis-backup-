@@ -9,7 +9,7 @@ agent:
 approvals:
   destructive_slash_confirm: false
 attachments:
-  storage: "C:/Users/Пользователь/AppData/Local/hermes/hermes-home"
+  storage: "hermes-home"
 auth:
   adopt_external_logins: true
   codex_login_flow: device_code
