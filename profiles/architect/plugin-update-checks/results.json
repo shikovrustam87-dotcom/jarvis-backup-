@@ -2,15 +2,15 @@
   {
     "name": "google",
     "class": "catalog",
-    "current": "4ddf7c2c7ed6d4664e7c17b24f17c20e94225116",
+    "current": "035163ebd1e1163f5ae3bb9a4510781372ace7ca",
     "latest": "035163ebd1e1163f5ae3bb9a4510781372ace7ca",
-    "update_available": true,
+    "update_available": false,
     "needs_fixing": null,
     "min_hermes": ">=0.23.6",
     "reason": "",
     "checked_install": {
       "source": "https://github.com/NousResearch/hermes-official-plugins#google",
-      "revision": "4ddf7c2c7ed6d4664e7c17b24f17c20e94225116",
+      "revision": "035163ebd1e1163f5ae3bb9a4510781372ace7ca",
       "pinned": true
     }
   },
@@ -18,7 +18,7 @@
     "name": "hermes-mobile-app-connector",
     "class": "catalog",
     "current": "4dd02de3c380f04ec8980f18dd3df14fbfb4028c",
-    "latest": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+    "latest": "104633dfa7e0f3a8e9fe20462ddc7dd3f16c0060",
     "update_available": true,
     "needs_fixing": null,
     "min_hermes": ">=0.23.6",
@@ -32,30 +32,30 @@
   {
     "name": "qqbot",
     "class": "catalog",
-    "current": "a2cd37a61a887b9f82125be046bb7e096e349610",
+    "current": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
     "latest": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
-    "update_available": true,
+    "update_available": false,
     "needs_fixing": null,
     "min_hermes": ">=0.23.4",
     "reason": "",
     "checked_install": {
       "source": "https://github.com/NousResearch/hermes-official-plugins#qqbot",
-      "revision": "a2cd37a61a887b9f82125be046bb7e096e349610",
+      "revision": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
       "pinned": true
     }
   },
   {
     "name": "weixin",
     "class": "catalog",
-    "current": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+    "current": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
     "latest": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
-    "update_available": true,
+    "update_available": false,
     "needs_fixing": null,
     "min_hermes": ">=0.22.3",
     "reason": "",
     "checked_install": {
       "source": "https://github.com/NousResearch/hermes-official-plugins#weixin",
-      "revision": "53b5b5b543e65c27c110bb985a7b36117d85274e",
+      "revision": "29d4315d151fed9cd4c8c4e196f3dc5007ad4167",
       "pinned": true
     }
   },
