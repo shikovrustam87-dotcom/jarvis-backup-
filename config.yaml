@@ -277,6 +277,8 @@ platforms:
       name: . .
       platform: telegram
       user_id: '596611073'
+  whatsapp:
+    enabled: true
 plugins:
   auto_apply: true
   clone_timeout_seconds: 300
