@@ -1,9 +1,9 @@
 {
-  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\security\\logs\\curator\\20261215-193357",
-  "last_run_at": "2026-12-15T19:33:57.774988+00:00",
-  "last_run_duration_seconds": 0.767588,
+  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\security\\logs\\curator\\20261222-201313",
+  "last_run_at": "2026-12-22T20:13:13.562172+00:00",
+  "last_run_duration_seconds": 1.419754,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 8
+  "run_count": 9
 }
