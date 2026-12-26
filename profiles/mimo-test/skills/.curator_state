@@ -1,9 +1,9 @@
 {
-  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\mimo-test\\logs\\curator\\20261218-191434",
-  "last_run_at": "2026-12-18T19:14:34.485700+00:00",
-  "last_run_duration_seconds": 0.235172,
+  "last_report_path": "C:\\Users\\Пользователь\\AppData\\Local\\hermes\\profiles\\mimo-test\\logs\\curator\\20261225-194913",
+  "last_run_at": "2026-12-25T19:49:13.817922+00:00",
+  "last_run_duration_seconds": 0.241462,
   "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": null,
   "paused": false,
-  "run_count": 7
+  "run_count": 8
 }
